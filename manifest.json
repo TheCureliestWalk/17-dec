@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-12-18T08:34:46+07:00",
+  "output_dir": "D:\\MasterProject\\!17-Dec",
+  "authoritative_sources": {
+    "yolo_images_and_labels": "d:\\MasterProject\\seg-bushings-to-assoc",
+    "flir_original_images": "d:\\MasterProject\\seg-bushings-to-assoc\\[original_FLIR_images]",
+    "thermal_npy": "D:\\ImageProcessingProject\\seg-bushings-to-assoc",
+    "linkage_ground_truth": "d:\\MasterProject\\seg-bushings-to-assoc\\association_dataset66\\matching_editor\\linkage_ground_truth.csv",
+    "session_state": "d:\\MasterProject\\seg-bushings-to-assoc\\association_dataset66\\matching_editor\\session_state.json",
+    "xgb_classifications_snapshot": {
+      "path": "d:\\MasterProject\\seg-bushings-to-assoc\\association_dataset66\\matching_editor\\xgb_gt\\classifications.json",
+      "sha256": "e141825e6f2e41dd9214c34242b98ddfbfd894733dc65035fd41d357a3b5f134"
+    },
+    "image_metadata": "d:\\MasterProject\\revision_experiments\\audit\\image_metadata_587.csv",
+    "master_5fold_splits": "d:\\MasterProject\\revision_experiments\\splits\\master_5fold_assignments.csv"
+  },
+  "counts": {
+    "images": 587,
+    "yolo_gt_instances": 6921,
+    "yolo_by_class": {
+      "body": 2577,
+      "joint": 2542,
+      "sa": 1802
+    },
+    "assoc_gt_records": 2741,
+    "assoc_by_kind": {
+      "pair": 2378,
+      "body_only": 199,
+      "joint_only": 164
+    },
+    "xgboost_gt_joints": {
+      "total": 2542,
+      "normal": 2237,
+      "abnormal": 305,
+      "pair_normal": 2094,
+      "pair_abnormal": 284,
+      "joint_only_normal": 143,
+      "joint_only_abnormal": 21,
+      "joint_fallbacks": 0,
+      "body_fallbacks": 0
+    }
+  },
+  "erosion_config": {
+    "schema": 1,
+    "ticks": 100,
+    "percent": 10.0,
+    "algorithm": "l2_precise_min_bbox_v1",
+    "size_definition": "min_tight_bbox_dimension"
+  },
+  "checksum_scope_exclusions": [
+    "5-fold_end_to_end/**",
+    "AGENT.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "MEMORY.md",
+    "PLAN.md",
+    "STATUS.md",
+    "labels.cache",
+    "checksums_sha256.csv"
+  ]
+}
